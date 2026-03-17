@@ -1,0 +1,24 @@
+{
+    "input_size": 144,
+    "hidden_size": 256,
+    "num_layers": 2,
+    "output_size": 1,
+    "sequence_length": 20,
+    "all_features": [
+        "duration.s",
+        "peak.c/s",
+        "total.counts",
+        "x.pos.asec",
+        "y.pos.asec",
+        "radial",
+        "active.region.ar",
+        "energy.kev.i",
+        "energy.kev.f",
+        "energy.kev",
+        "flag.1",
+        "flag.2",
+        "flag.3",
+        "flag.4",
+        "flag.5"
+    ]
+}
